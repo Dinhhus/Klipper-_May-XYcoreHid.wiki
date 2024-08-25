@@ -7,4 +7,5 @@ Download and slice the :page_facing_up:[ Klipper3d pressure advance tower STL](h
 [The only modifications you should make are these:](https://ellis3dp.com/Print-Tuning-Guide/articles/pressure_linear_advance/tower_method.html)
 
 SET_GCODE_OFFSET Z_ADJUST=+0.05 MOVE=1
+
 SAVE_CONFIG
