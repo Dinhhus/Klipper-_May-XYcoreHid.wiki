@@ -9,3 +9,5 @@ Download and slice the :page_facing_up:[ Klipper3d pressure advance tower STL](h
 SET_GCODE_OFFSET Z_ADJUST=+0.05 MOVE=1
 
 SAVE_CONFIG
+
+BED_MESH_PROFILE LOAD="default2"
